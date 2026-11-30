@@ -189,6 +189,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -200,6 +201,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -211,6 +213,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -513,6 +516,7 @@
       "pin_to_pin": "ignore",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -670,7 +674,7 @@
       "VDDO_4": "rgb(200, 163, 17)",
       "VDD_HP": "rgb(200, 163, 17)"
     },
-    "netclass_assignments": null,
+    "netclass_assignments": {},
     "netclass_patterns": [
       {
         "netclass": "MIPI_100R",
@@ -934,7 +938,7 @@
         "uuid": "b7952862-8d86-4464-ae6b-e7392f598094"
       }
     ],
-    "used_designators": "BT1,#FLG1-9,SW1-2,Card1,C1-216,FPC1,JP1-6,TP1-142,R1-193,Q1-56,D1-22,U1-30,L1-7,USB1-3,J1-14,#PWR1-356,Y1-2",
+    "used_designators": "#FLG1-9,#PWR1-356,BT1,C1-216,Card1,D1-22,FPC1,J1-14,JP1-6,L1-7,Q1-56,R1-193,SW1-2,TP1-142,U1-30,USB1-3,Y1-2",
     "variants": []
   },
   "sheets": [

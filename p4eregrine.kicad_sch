@@ -4853,7 +4853,7 @@
 	)
 	(text "GPIO36 must be HI if GPIO35 is LOW on boot\nto enter joint download boot mode"
 		(exclude_from_sim no)
-		(at 145.034 163.322 0)
+		(at 144.78 161.798 0)
 		(effects
 			(font
 				(size 0.7112 0.7112)
